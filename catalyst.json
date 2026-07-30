@@ -1,0 +1,14 @@
+{
+  "appsail": [
+    {
+      "source": "appsail",
+      "name": "AppSail"
+    }
+  ],
+  "slate": [
+    {
+      "name": "react-vite",
+      "source": "/Users/nithya/healthcare-project/react-vite"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "defaults": {
+    "project": 1,
+    "env": 1
+  },
+  "actives": {
+    "project": 1,
+    "env": 1
+  },
+  "projects": [
+    {
+      "idx": 1,
+      "id": "61534000000023001",
+      "name": "healthcare-project",
+      "domain": {
+        "id": "50044509341",
+        "name": "healthcare-project-60080594750.development"
+      },
+      "timezone": "Asia/Kolkata",
+      "env": [
+        {
+          "idx": 1,
+          "id": "60080594750",
+          "name": "Development",
+          "type": 3
+        }
+      ]
+    }
+  ]
+}
